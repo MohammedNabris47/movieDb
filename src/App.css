@@ -1,0 +1,86 @@
+@import url(https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+body {
+  background-color: #040404;
+}
+body::selection {
+  background-color: #000000;
+  color: #fff;
+}
+.custom {
+  height: 400px;
+  width: 100%;
+  object-fit: cover;
+  object-position: top;
+  opacity: 0.3;
+}
+.titlePosition {
+  left: 50%;
+  transform: translate(-50%, -50%);
+  top: 40%;
+}
+.ft {
+  font-size: 15px;
+}
+.button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 8px 15px;
+  background-color: #000000;
+  color: #fff;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.searchWidth {
+  width: 50%;
+}
+.frm {
+  outline: none;
+  border: none;
+  width: 100%;
+  padding: 4px 4px;
+  border-radius: 5px;
+  background-color: #000000;
+  color: #fff;
+  font-size: 14px;
+}
+.frm::placeholder {
+  font-size: 14px;
+}
+@media (max-width: 768px) {
+  .searchWidth {
+    width: 100%;
+  }
+  .ft {
+    font-size: 12px;
+  }
+  .titlePosition {
+    width: 70%;
+    top: 50%;
+  }
+}
+.post {
+  width: 100%;
+  height: 90%;
+  object-fit: cover;
+  object-position: center;
+}
+.customImg {
+  height: 500px;
+  width: 100%;
+  object-fit: cover;
+  object-position: top center;
+  opacity: 0.8;
+}
+.buttonPosition {
+  bottom: 10%;
+  left: 5%;
+}
